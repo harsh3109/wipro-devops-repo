@@ -1,7 +1,7 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: my-nginx-deployment
+  name: my_nginx-deployment
 spec:
   replicas: 3                     # Desired state: 3 Pods
   selector:
@@ -13,7 +13,7 @@ spec:
         app: nginx
     spec:
       containers:
-        - name: my-nginx-container
+        - name: my_nginx-container
           image: harsh3109/docker_1:latest        # Pulled explicitly from Docker Hub         
           ports:
             - containerPort: 80
